@@ -26,7 +26,7 @@ I build small tools for problems that annoyed me long enough. Sometimes they ann
 
 It's in beta: it works, but few people have tried it yet. You could be one of the brave ones.
 
-**[Download it](https://github.com/EdgarConD/tangerpop/releases)** · **[See the code](https://github.com/EdgarConD/tangerpop)** · **[Tell me what broke](https://github.com/EdgarConD/tangerpop/issues/new/choose)**
+**[Download it](https://github.com/EdgarConD/tangerpop/releases)** · **[Watch the demo](https://www.youtube.com/watch?v=8ayfr53Fm74)** · **[See the code](https://github.com/EdgarConD/tangerpop)** · **[Tell me what broke](https://github.com/EdgarConD/tangerpop/issues/new/choose)**
 
 ## Also in the oven
 
