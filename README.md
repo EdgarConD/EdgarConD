@@ -26,7 +26,28 @@ I build small tools for problems that annoyed me long enough. Sometimes they ann
 
 It's in beta: it works, but few people have tried it yet. You could be one of the brave ones.
 
-**[Download it](https://github.com/EdgarConD/tangerpop/releases)** · **[Watch the demo](https://www.youtube.com/watch?v=8ayfr53Fm74)** · **[See the code](https://github.com/EdgarConD/tangerpop)** · **[Tell me what broke](https://github.com/EdgarConD/tangerpop/issues/new/choose)**
+**[Get it from the Microsoft Store](https://apps.microsoft.com/detail/9nfwp971n70h)** · **[Installer](https://github.com/EdgarConD/tangerpop/releases)** · **[Watch the demo](https://www.youtube.com/watch?v=8ayfr53Fm74)** · **[See the code](https://github.com/EdgarConD/tangerpop)** · **[Tell me what broke](https://github.com/EdgarConD/tangerpop/issues/new/choose)**
+
+## Say hi to Dimensa
+
+**Physical units for Python that catch your mistakes before they reach the result.** Try to add metres to seconds and it stops you, before your bridge finds out.
+
+```python
+from dimensa import calc
+
+print(calc("0.5 * m * v^2", to="kJ", m="1200 kg", v="90 km/h"))  # 375.0 kJ
+```
+
+- Unit conversions, dimensional analysis and uncertainty, carried through the whole calculation.
+- Works with NumPy, pandas and SymPy, and writes your equations in LaTeX.
+- Comes with a terminal calculator and an MCP server, so AI assistants can stop guessing units.
+- Free and open source, for Python 3.8 or later.
+
+```bash
+pip install dimensa
+```
+
+**[Get it from PyPI](https://pypi.org/project/dimensa/)** · **[Read the docs](https://github.com/EdgarConD/Dimensa#readme)** · **[Tell me what broke](https://github.com/EdgarConD/Dimensa/issues)**
 
 ## Also in the oven
 
