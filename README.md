@@ -30,6 +30,13 @@ It's in beta: it works, but few people have tried it yet. You could be one of th
 
 ## Say hi to Dimensa
 
+<a href="https://github.com/EdgarConD/Dimensa">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EdgarConD/Dimensa/main/docs/images/dimensa-logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/EdgarConD/Dimensa/main/docs/images/dimensa-logo.svg" alt="Dimensa" width="260">
+  </picture>
+</a>
+
 **Physical units for Python that catch your mistakes before they reach the result.** Try to add metres to seconds and it stops you, before your bridge finds out.
 
 ```python
