@@ -54,7 +54,7 @@ print(calc("0.5 * m * v^2", to="kJ", m="1200 kg", v="90 km/h"))  # 375.0 kJ
 pip install dimensa
 ```
 
-**[Get it from PyPI](https://pypi.org/project/dimensa/)** · **[Read the docs](https://github.com/EdgarConD/Dimensa#readme)** · **[Tell me what broke](https://github.com/EdgarConD/Dimensa/issues)**
+**[Get it from PyPI](https://pypi.org/project/dimensa/)** · **[Watch the demo](https://www.youtube.com/watch?v=2Kp1QsyLRWE)** · **[Read the docs](https://github.com/EdgarConD/Dimensa#readme)** · **[Tell me what broke](https://github.com/EdgarConD/Dimensa/issues)**
 
 ## Also in the oven
 
