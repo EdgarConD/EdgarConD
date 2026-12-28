@@ -60,8 +60,8 @@ pip install dimensa
 
 <a href="https://github.com/EdgarConD/lunody">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./lunody-logo-dark.svg">
-    <img src="./lunody-logo-light.svg" alt="Lunody" width="260">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EdgarConD/EdgarConD/main/lunody-logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/EdgarConD/EdgarConD/main/lunody-logo-light.svg" alt="Lunody" width="260">
   </picture>
 </a>
 
